@@ -1,0 +1,86 @@
+2025-10-07 18:17:35 - Accessed login.php
+2025-10-07 18:17:35 - Received: username='admin', password='12345', CONTENT_TYPE='application/json'
+2025-10-07 18:17:35 - DB result num_rows=1
+2025-10-07 18:17:35 - Login success for username='admin'
+2025-10-07 18:17:37 - Accessed login.php
+2025-10-07 18:17:37 - Received: username='admin', password='12345', CONTENT_TYPE='application/json'
+2025-10-07 18:17:37 - DB result num_rows=1
+2025-10-07 18:17:37 - Login success for username='admin'
+2025-10-07 18:44:23 - Accessed login.php
+2025-10-07 18:44:23 - Error: Method not allowed
+2025-10-08 09:48:14 - Accessed login.php
+2025-10-08 09:48:14 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:14 - DB result num_rows=1
+2025-10-08 09:48:14 - Login success for username='admin'
+2025-10-08 09:48:16 - Accessed login.php
+2025-10-08 09:48:16 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:16 - DB result num_rows=1
+2025-10-08 09:48:16 - Login success for username='admin'
+2025-10-08 09:48:17 - Accessed login.php
+2025-10-08 09:48:17 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:17 - DB result num_rows=1
+2025-10-08 09:48:17 - Login success for username='admin'
+2025-10-08 09:48:18 - Accessed login.php
+2025-10-08 09:48:18 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:18 - DB result num_rows=1
+2025-10-08 09:48:18 - Login success for username='admin'
+2025-10-08 09:48:23 - Accessed login.php
+2025-10-08 09:48:23 - Received: username='jjn', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:23 - DB result num_rows=0
+2025-10-08 09:48:23 - Login failed: Username not found 'jjn'
+2025-10-08 09:48:37 - Accessed login.php
+2025-10-08 09:48:37 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:48:37 - DB result num_rows=1
+2025-10-08 09:48:37 - Login success for username='admin'
+2025-10-08 09:49:07 - Accessed login.php
+2025-10-08 09:49:07 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:49:07 - DB result num_rows=1
+2025-10-08 09:49:07 - Login success for username='admin'
+2025-10-08 09:49:08 - Accessed login.php
+2025-10-08 09:49:08 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:49:08 - DB result num_rows=1
+2025-10-08 09:49:08 - Login success for username='admin'
+2025-10-08 09:49:09 - Accessed login.php
+2025-10-08 09:49:09 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:49:09 - DB result num_rows=1
+2025-10-08 09:49:09 - Login success for username='admin'
+2025-10-08 09:50:14 - Accessed login.php
+2025-10-08 09:50:14 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:50:14 - DB result num_rows=1
+2025-10-08 09:50:14 - Login success for username='admin'
+2025-10-08 09:52:52 - Accessed login.php
+2025-10-08 09:52:52 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:52 - DB result num_rows=1
+2025-10-08 09:52:52 - Login success for username='admin'
+2025-10-08 09:52:53 - Accessed login.php
+2025-10-08 09:52:53 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:53 - DB result num_rows=1
+2025-10-08 09:52:53 - Login success for username='admin'
+2025-10-08 09:52:53 - Accessed login.php
+2025-10-08 09:52:53 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:53 - DB result num_rows=1
+2025-10-08 09:52:53 - Login success for username='admin'
+2025-10-08 09:52:54 - Accessed login.php
+2025-10-08 09:52:54 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:54 - DB result num_rows=1
+2025-10-08 09:52:54 - Login success for username='admin'
+2025-10-08 09:52:54 - Accessed login.php
+2025-10-08 09:52:54 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:54 - DB result num_rows=1
+2025-10-08 09:52:54 - Login success for username='admin'
+2025-10-08 09:52:54 - Accessed login.php
+2025-10-08 09:52:54 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:52:54 - DB result num_rows=1
+2025-10-08 09:52:54 - Login success for username='admin'
+2025-10-08 09:59:25 - Accessed login.php
+2025-10-08 09:59:25 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:59:25 - DB result num_rows=1
+2025-10-08 09:59:25 - Login success for username='admin'
+2025-10-08 09:59:28 - Accessed login.php
+2025-10-08 09:59:28 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:59:28 - DB result num_rows=1
+2025-10-08 09:59:28 - Login success for username='admin'
+2025-10-08 09:59:30 - Accessed login.php
+2025-10-08 09:59:30 - Received: username='admin', password='12345', CONTENT_TYPE='application/x-www-form-urlencoded; charset=utf-8'
+2025-10-08 09:59:30 - DB result num_rows=1
+2025-10-08 09:59:30 - Login success for username='admin'
